@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | InnovateTech Solutions</title>
+  <meta name="description" content="Contact InnovateTech Solutions - Let's build something great." />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="images/favicon-32.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-layout contact-page">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header" role="banner">
+  <div class="branding">
+  <img src="images/logo.svg" alt="InnovateTech Solutions logo" class="logo" />
+    <span class="company-name">InnovateTech Solutions</span>
+  </div>
+  <div class="nav-group">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <nav class="primary-nav" id="primary-menu" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  <label for="nav-toggle" class="hamburger" aria-controls="primary-menu" aria-expanded="false"><span></span></label>
+    <a href="#form" class="btn cta get-started">Get Started</a>
+  </div>
+</header>
+<main class="site-main" id="main-content">
+  <h1>Contact Us</h1>
+  <section aria-labelledby="contact-info-heading" class="contact-info">
+  <h2 id="contact-info-heading">Our Hyderabad Office</h2>
+    <address>
+      5th Floor, Phoenix Tech Tower<br />
+      HITEC City, Hyderabad 500081, India<br />
+      <a href="tel:+914042001234">+91 40 4200 1234</a><br />
+      <a href="mailto:hello@innovatetech.example">hello@innovatetech.example</a>
+    </address>
+    <table class="office-hours" aria-label="Office hours">
+      <caption class="visually-hidden">Office Hours</caption>
+      <thead>
+        <tr><th scope="col">Day</th><th scope="col">Hours</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Mon–Fri</th><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><th scope="row">Saturday</th><td>10:00 AM – 2:00 PM</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="2">All times CST</td></tr>
+      </tfoot>
+    </table>
+  </section>
+  <section id="form" aria-labelledby="contact-form-heading" class="contact-form-section">
+    <h2 id="contact-form-heading">Project Inquiry Form</h2>
+    <form action="#" method="post" novalidate>
+      <fieldset>
+        <legend>Personal Information</legend>
+        <div class="form-row">
+          <label for="full-name">Full Name <span aria-hidden="true" class="req">*</span></label>
+          <input type="text" id="full-name" name="full-name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email <span aria-hidden="true" class="req">*</span></label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" />
+        </div>
+        <div class="form-row">
+          <label for="company">Company / Organization</label>
+          <input type="text" id="company" name="company" />
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Inquiry Details</legend>
+        <div class="form-row">
+          <label for="service">Service Interest</label>
+          <select id="service" name="service">
+            <option>Web Development</option>
+            <option>Mobile Apps</option>
+            <option>Consulting</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <fieldset class="inline">
+          <legend>Project Timeline</legend>
+          <label><input type="radio" name="timeline" value="asap" /> ASAP</label>
+          <label><input type="radio" name="timeline" value="1-3" /> 1–3 months</label>
+          <label><input type="radio" name="timeline" value="3-6" /> 3–6 months</label>
+          <label><input type="radio" name="timeline" value="6+" /> 6+ months</label>
+        </fieldset>
+        <div class="form-row range-row">
+          <label for="budget">Budget Range (INR)</label>
+          <input type="range" id="budget" name="budget" min="1000" max="50000" step="1000" />
+          <output id="budget-output" for="budget"></output>
+        </div>
+        <fieldset class="inline">
+          <legend>Project Type</legend>
+          <label><input type="checkbox" name="ptype" value="new-site" /> New Website</label>
+            <label><input type="checkbox" name="ptype" value="redesign" /> Redesign</label>
+            <label><input type="checkbox" name="ptype" value="mobile-app" /> Mobile App</label>
+            <label><input type="checkbox" name="ptype" value="ecommerce" /> E-commerce</label>
+            <label><input type="checkbox" name="ptype" value="other" /> Other</label>
+        </fieldset>
+      </fieldset>
+      <fieldset>
+        <legend>Message</legend>
+        <div class="form-row">
+          <label for="description">Project Description <span aria-hidden="true" class="req">*</span></label>
+          <textarea id="description" name="description" rows="4" required></textarea>
+        </div>
+        <div class="form-row">
+          <label for="requirements">Upload Requirements (PDF, DOC)</label>
+          <input type="file" id="requirements" name="requirements" accept=".pdf,.doc,.docx,.txt" />
+        </div>
+        <fieldset class="inline">
+          <legend>Preferred Contact Method</legend>
+          <label><input type="radio" name="contact-method" value="email" /> Email</label>
+          <label><input type="radio" name="contact-method" value="phone" /> Phone</label>
+          <label><input type="radio" name="contact-method" value="video" /> Video Call</label>
+        </fieldset>
+      </fieldset>
+      <fieldset>
+        <legend>Terms</legend>
+        <label class="block"><input type="checkbox" name="terms" required /> I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</label>
+        <label class="block"><input type="checkbox" name="newsletter" /> Subscribe to our newsletter</label>
+      </fieldset>
+      <div class="form-actions">
+        <button type="submit" class="btn primary">Submit</button>
+        <button type="reset" class="btn secondary">Reset</button>
+      </div>
+    </form>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <p>&copy; <span id="year"></span> InnovateTech Solutions.</p>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();const budget=document.getElementById('budget');const out=document.getElementById('budget-output');if(budget&&out){const format=v=>"₹"+Number(v).toLocaleString('en-IN');const update=()=>out.textContent=format(budget.value);budget.addEventListener('input',update);update();}const navToggle=document.getElementById('nav-toggle');const hamburger=document.querySelector('.hamburger');function sync(){if(hamburger)hamburger.setAttribute('aria-expanded',navToggle.checked?'true':'false');}if(navToggle){navToggle.addEventListener('change',sync);sync();document.querySelectorAll('.primary-nav a').forEach(a=>a.addEventListener('click',()=>{if(window.matchMedia('(max-width:720px)').matches && navToggle.checked){navToggle.checked=false;sync();}}));}</script>
+</body>
+</html>

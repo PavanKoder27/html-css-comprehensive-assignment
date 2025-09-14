@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About | InnovateTech Solutions</title>
+  <meta name="description" content="Learn about InnovateTech Solutions: history, team, values." />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="images/favicon-32.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-layout about-page">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header" role="banner">
+  <div class="branding">
+  <img src="images/logo.svg" alt="InnovateTech Solutions logo" class="logo" />
+    <span class="company-name">InnovateTech Solutions</span>
+  </div>
+  <div class="nav-group">
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <nav class="primary-nav" id="primary-menu" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  <label for="nav-toggle" class="hamburger" aria-controls="primary-menu" aria-expanded="false"><span></span></label>
+    <a href="contact.html" class="btn cta get-started">Get Started</a>
+  </div>
+</header>
+<main class="site-main" id="main-content">
+  <h1>About InnovateTech Solutions</h1>
+  <section class="history" aria-labelledby="history-heading">
+    <h2 id="history-heading">Our History</h2>
+    <ol class="timeline">
+      <li>
+        <h3>2018 – Founded</h3>
+        <p>Company established with a mission to deliver modern digital solutions.</p>
+      </li>
+      <li>
+        <h3>2019 – First 20 Projects</h3>
+        <p>Rapid growth delivering high-quality web platforms.</p>
+      </li>
+      <li>
+        <h3>2021 – Cloud Expansion</h3>
+        <p>Introduced cloud and DevOps services improving client scalability.</p>
+      </li>
+      <li>
+        <h3>2023 – Global Clients</h3>
+        <p>Expanded to serve clients across 5 continents.</p>
+      </li>
+    </ol>
+  </section>
+  <section class="team" aria-labelledby="team-heading">
+    <h2 id="team-heading">Leadership & Team</h2>
+    <div class="team-grid">
+      <article class="team-member" aria-labelledby="tm1-name">
+  <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=70" alt="Photo of Jane Smith, CEO" />
+        <h3 id="tm1-name">Jane Smith</h3>
+        <p class="role">Chief Executive Officer</p>
+        <p>Vision-driven leader focused on innovation and customer value.</p>
+      </article>
+      <article class="team-member" aria-labelledby="tm2-name">
+  <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=70" alt="Photo of Omar Lee, CTO" />
+        <h3 id="tm2-name">Omar Lee</h3>
+        <p class="role">Chief Technology Officer</p>
+        <p>Architect of reliable, scalable digital platforms.</p>
+      </article>
+      <article class="team-member" aria-labelledby="tm3-name">
+  <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=70" alt="Photo of Priya Patel, Design Lead" />
+        <h3 id="tm3-name">Priya Patel</h3>
+        <p class="role">Design Lead</p>
+        <p>Champion of inclusive, user-centered design.</p>
+      </article>
+      <article class="team-member" aria-labelledby="tm4-name">
+  <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=70" alt="Photo of Carlos Gomez, Engineering Lead" />
+        <h3 id="tm4-name">Carlos Gomez</h3>
+        <p class="role">Engineering Lead</p>
+        <p>Ensures technical excellence and performance.</p>
+      </article>
+    </div>
+  </section>
+  <section class="values" aria-labelledby="values-heading">
+    <h2 id="values-heading">Our Values</h2>
+    <ul class="values-list">
+      <li><span class="icon" aria-hidden="true">⚙️</span> Innovation – Continuously improving and experimenting.</li>
+      <li><span class="icon" aria-hidden="true">🤝</span> Collaboration – Partnering closely with clients and teams.</li>
+      <li><span class="icon" aria-hidden="true">🛡️</span> Integrity – Ethical, transparent decision-making.</li>
+      <li><span class="icon" aria-hidden="true">🌍</span> Sustainability – Building inclusive, responsible tech.</li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <p><strong>Hyderabad Office:</strong> 5th Floor, Phoenix Tech Tower, HITEC City, Hyderabad 500081, India</p>
+  <p>&copy; <span id="year"></span> InnovateTech Solutions.</p>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();const navToggle=document.getElementById('nav-toggle');const hamburger=document.querySelector('.hamburger');function sync(){if(hamburger)hamburger.setAttribute('aria-expanded',navToggle.checked?'true':'false');}if(navToggle){navToggle.addEventListener('change',sync);sync();document.querySelectorAll('.primary-nav a').forEach(a=>a.addEventListener('click',()=>{if(window.matchMedia('(max-width:720px)').matches && navToggle.checked){navToggle.checked=false;sync();}}));}</script>
+</body>
+</html>

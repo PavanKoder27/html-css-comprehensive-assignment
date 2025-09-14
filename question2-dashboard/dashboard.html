@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard | InnovateTech</title>
+  <meta name="description" content="InnovateTech Admin Dashboard Interface" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="images/favicon-32.png" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body class="dashboard-layout">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <aside class="sidebar" aria-label="Sidebar navigation">
+    <div class="sidebar-header">
+      <h1 class="logo">IT Admin</h1>
+    </div>
+    <nav class="sidebar-nav" aria-label="Dashboard primary">
+      <ul id="side-nav">
+        <li class="active"><a href="#overview" data-tab-target="overview"><span aria-hidden="true">🏠</span> Dashboard</a></li>
+        <li><a href="#products" data-tab-target="products"><span aria-hidden="true">📦</span> Products</a></li>
+        <li><a href="#orders" data-tab-target="orders"><span aria-hidden="true">🧾</span> Orders</a></li>
+        <li><a href="#users" data-tab-target="users"><span aria-hidden="true">👥</span> Users</a></li>
+        <li><a href="#profile" data-tab-target="profile"><span aria-hidden="true">⚙️</span> Profile</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-mini">
+  <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=160&q=70" alt="Admin user avatar" />
+        <div>
+          <strong>Admin User</strong>
+          <small>admin@site.test</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" hidden></div>
+  <header class="dash-header" aria-label="Dashboard header">
+    <button class="menu-toggle" aria-label="Toggle sidebar" aria-expanded="false" aria-controls="side-nav">☰</button>
+    <h2 class="page-title">Overview</h2>
+    <form class="search" role="search"><input type="search" placeholder="Search..." aria-label="Search" /></form>
+    <div class="header-actions">
+      <div class="dropdown notifications">
+        <button aria-haspopup="true" aria-expanded="false">🔔<span class="badge">3</span></button>
+        <ul class="menu" aria-label="Notifications">
+          <li><a href="#">New order received</a></li>
+          <li><a href="#">Server deployment success</a></li>
+          <li><a href="#">User signed up</a></li>
+        </ul>
+      </div>
+      <div class="dropdown profile">
+  <button aria-haspopup="true" aria-expanded="false"><img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=160&q=70" alt="User menu" class="avatar" /></button>
+        <ul class="menu" aria-label="User menu">
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <main class="dash-main" id="main-content">
+    <!-- Tab Navigation (CSS-only using radio buttons) -->
+    <div class="tabs" role="tablist" aria-label="Dashboard sections">
+      <input type="radio" name="dash-tabs" id="tab-overview" class="tab-input" checked />
+      <label for="tab-overview" id="label-overview" role="tab" aria-controls="panel-overview" aria-selected="true">Overview</label>
+      <input type="radio" name="dash-tabs" id="tab-orders" class="tab-input" />
+      <label for="tab-orders" id="label-orders" role="tab" aria-controls="panel-orders" aria-selected="false">Orders</label>
+      <input type="radio" name="dash-tabs" id="tab-users" class="tab-input" />
+      <label for="tab-users" id="label-users" role="tab" aria-controls="panel-users" aria-selected="false">Users</label>
+      <input type="radio" name="dash-tabs" id="tab-products" class="tab-input" />
+      <label for="tab-products" id="label-products" role="tab" aria-controls="panel-products" aria-selected="false">Products</label>
+      <input type="radio" name="dash-tabs" id="tab-quick" class="tab-input" />
+      <label for="tab-quick" id="label-quick" role="tab" aria-controls="panel-quick" aria-selected="false">Quick Actions</label>
+      <input type="radio" name="dash-tabs" id="tab-profile" class="tab-input" />
+      <label for="tab-profile" id="label-profile" role="tab" aria-controls="panel-profile" aria-selected="false">Profile Settings</label>
+      <span class="tab-indicator" aria-hidden="true"></span>
+    </div>
+
+    <!-- Overview Panel -->
+    <section id="panel-overview" class="tab-panel" role="tabpanel" tabindex="0" aria-labelledby="label-overview">
+      <section class="stats" aria-labelledby="stats-heading">
+      <h3 id="stats-heading" class="visually-hidden">Statistics</h3>
+      <div class="stats-grid">
+          <article class="stat-card" aria-label="Revenue">
+            <header>💰 Revenue (INR)</header>
+            <p class="value">₹35,00,000 <span class="change up">+12%</span></p>
+        </article>
+        <article class="stat-card" aria-label="Users">
+          <header>👥 Users</header>
+          <p class="value">8,210 <span class="change up">+5%</span></p>
+        </article>
+        <article class="stat-card" aria-label="Orders">
+         <header>🧾 Orders</header>
+         <p class="value">1,120 <span class="change down">-2%</span></p>
+        </article>
+        <article class="stat-card" aria-label="Growth">
+          <header>📈 Growth</header>
+          <p class="value">68% <span class="change up">+9%</span></p>
+        </article>
+      </div>
+      </section>
+    </section>
+
+    <!-- Orders Panel -->
+    <section id="panel-orders" class="tab-panel" role="tabpanel" tabindex="0" aria-labelledby="label-orders">
+      <div class="table-wrapper">
+        <h4>Recent Orders</h4>
+        <table class="data" aria-describedby="orders-caption-alt">
+          <caption id="orders-caption-alt" class="visually-hidden">Recent orders full list</caption>
+          <thead>
+            <tr>
+              <th scope="col">Order ID</th><th scope="col">Customer</th><th scope="col">Product</th><th scope="col">Amount</th><th scope="col">Status</th><th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+              <tr><td data-label="Order ID">#1001</td><td data-label="Customer">A. Carter</td><td data-label="Product">Hosting Plan</td><td data-label="Amount">₹9,999</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-01</td></tr>
+              <tr><td data-label="Order ID">#1002</td><td data-label="Customer">J. Smith</td><td data-label="Product">Consulting</td><td data-label="Amount">₹32,000</td><td data-label="Status"><span class="badge pending">Pending</span></td><td data-label="Date">2025-09-02</td></tr>
+              <tr><td data-label="Order ID">#1003</td><td data-label="Customer">R. Chen</td><td data-label="Product">DevOps Setup</td><td data-label="Amount">₹74,500</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-03</td></tr>
+              <tr><td data-label="Order ID">#1004</td><td data-label="Customer">M. Jones</td><td data-label="Product">Mobile App</td><td data-label="Amount">₹3,80,000</td><td data-label="Status"><span class="badge progress">In Progress</span></td><td data-label="Date">2025-09-04</td></tr>
+              <tr><td data-label="Order ID">#1005</td><td data-label="Customer">K. Patel</td><td data-label="Product">UI Design</td><td data-label="Amount">₹53,000</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-05</td></tr>
+              <tr><td data-label="Order ID">#1006</td><td data-label="Customer">L. Garcia</td><td data-label="Product">Cloud Audit</td><td data-label="Amount">₹95,000</td><td data-label="Status"><span class="badge failed">Failed</span></td><td data-label="Date">2025-09-06</td></tr>
+              <tr><td data-label="Order ID">#1007</td><td data-label="Customer">P. Singh</td><td data-label="Product">Analytics Setup</td><td data-label="Amount">₹82,000</td><td data-label="Status"><span class="badge pending">Pending</span></td><td data-label="Date">2025-09-07</td></tr>
+              <tr><td data-label="Order ID">#1008</td><td data-label="Customer">D. White</td><td data-label="Product">Security Review</td><td data-label="Amount">₹1,75,000</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-08</td></tr>
+              <tr><td data-label="Order ID">#1001</td><td data-label="Customer">A. Carter</td><td data-label="Product">Hosting Plan</td><td data-label="Amount">₹9,999</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-01</td></tr>
+              <tr><td data-label="Order ID">#1002</td><td data-label="Customer">J. Smith</td><td data-label="Product">Consulting</td><td data-label="Amount">₹32,000</td><td data-label="Status"><span class="badge pending">Pending</span></td><td data-label="Date">2025-09-02</td></tr>
+              <tr><td data-label="Order ID">#1003</td><td data-label="Customer">R. Chen</td><td data-label="Product">DevOps Setup</td><td data-label="Amount">₹74,500</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-03</td></tr>
+              <tr><td data-label="Order ID">#1004</td><td data-label="Customer">M. Jones</td><td data-label="Product">Mobile App</td><td data-label="Amount">₹3,80,000</td><td data-label="Status"><span class="badge progress">In Progress</span></td><td data-label="Date">2025-09-04</td></tr>
+              <tr><td data-label="Order ID">#1005</td><td data-label="Customer">K. Patel</td><td data-label="Product">UI Design</td><td data-label="Amount">₹53,000</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-05</td></tr>
+              <tr><td data-label="Order ID">#1006</td><td data-label="Customer">L. Garcia</td><td data-label="Product">Cloud Audit</td><td data-label="Amount">₹95,000</td><td data-label="Status"><span class="badge failed">Failed</span></td><td data-label="Date">2025-09-06</td></tr>
+              <tr><td data-label="Order ID">#1007</td><td data-label="Customer">P. Singh</td><td data-label="Product">Analytics Setup</td><td data-label="Amount">₹82,000</td><td data-label="Status"><span class="badge pending">Pending</span></td><td data-label="Date">2025-09-07</td></tr>
+              <tr><td data-label="Order ID">#1008</td><td data-label="Customer">D. White</td><td data-label="Product">Security Review</td><td data-label="Amount">₹1,75,000</td><td data-label="Status"><span class="badge success">Paid</span></td><td data-label="Date">2025-09-08</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Users Panel -->
+    <section id="panel-users" class="tab-panel" role="tabpanel" tabindex="0" aria-labelledby="label-users">
+      <div class="table-wrapper">
+        <h4>User Analytics</h4>
+        <table class="data" aria-describedby="users-caption-alt">
+          <caption id="users-caption-alt" class="visually-hidden">User analytics by type</caption>
+          <thead>
+            <tr><th colspan="4">User Types</th></tr>
+            <tr><th scope="col">User Type</th><th scope="col">Count</th><th scope="col">Percentage</th><th scope="col">Trend</th></tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="User Type">New</td><td data-label="Count">320</td><td data-label="Percentage">18%</td><td data-label="Trend">↑</td></tr>
+            <tr><td data-label="User Type">Returning</td><td data-label="Count">1,240</td><td data-label="Percentage">70%</td><td data-label="Trend">→</td></tr>
+            <tr><td data-label="User Type">Churn Risk</td><td data-label="Count">110</td><td data-label="Percentage">6%</td><td data-label="Trend">↓</td></tr>
+            <tr><td data-label="User Type">Enterprise</td><td data-label="Count">100</td><td data-label="Percentage">6%</td><td data-label="Trend">↑</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="4">Total Users: 1,770</td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- Products Panel (placeholder) -->
+    <section id="panel-products" class="tab-panel" role="tabpanel" tabindex="0" aria-labelledby="label-products">
+      <div class="table-wrapper">
+          <h4>Products</h4>
+          <table class="data" aria-describedby="products-caption">
+            <caption id="products-caption" class="visually-hidden">Current product catalog with INR pricing</caption>
+            <thead>
+              <tr><th scope="col">SKU</th><th scope="col">Name</th><th scope="col">Category</th><th scope="col">Price (INR)</th><th scope="col">Stock</th><th scope="col">Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><td data-label="SKU">HOST-BASIC</td><td data-label="Name">Basic Hosting</td><td data-label="Category">Hosting</td><td data-label="Price">₹4,999</td><td data-label="Stock">120</td><td data-label="Status"><span class="badge success">Active</span></td></tr>
+              <tr><td data-label="SKU">CONS-STD</td><td data-label="Name">Consulting Pack</td><td data-label="Category">Consulting</td><td data-label="Price">₹45,000</td><td data-label="Stock">40</td><td data-label="Status"><span class="badge success">Active</span></td></tr>
+              <tr><td data-label="SKU">DEV-MBL</td><td data-label="Name">Mobile Dev Sprint</td><td data-label="Category">Development</td><td data-label="Price">₹2,50,000</td><td data-label="Stock">8</td><td data-label="Status"><span class="badge progress">In Dev</span></td></tr>
+              <tr><td data-label="SKU">DEV-WEB</td><td data-label="Name">Web App Bundle</td><td data-label="Category">Development</td><td data-label="Price">₹3,20,000</td><td data-label="Stock">12</td><td data-label="Status"><span class="badge success">Active</span></td><tr>
+              <tr><td data-label="SKU">SEC-AUD</td><td data-label="Name">Security Audit</td><td data-label="Category">Security</td><td data-label="Price">₹95,000</td><td data-label="Stock">15</td><td data-label="Status"><span class="badge pending">Planned</span></td></tr>
+            </tbody>
+            <tfoot><tr><td colspan="6">5 products listed</td></tr></tfoot>
+          </table>
+        </div>
+      </section>
+      </div>
+    </section>
+
+    <!-- Quick Actions Panel -->
+    <section id="panel-quick" class="tab-panel" role="tabpanel" tabindex="0" aria-labelledby="label-quick">
+      <section class="quick-actions" aria-labelledby="qa-heading">
+      <h3 id="qa-heading">Add New Product</h3>
+      <form class="product-form" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Product Information</legend>
+          <div class="field"><label for="pname">Product Name *</label><input id="pname" name="pname" required type="text" /></div>
+          <div class="field"><label for="pcat">Category</label><select id="pcat" name="pcat"><option>Hosting</option><option>Consulting</option><option>Development</option></select></div>
+          <div class="field"><label for="pprice">Price</label><input id="pprice" name="pprice" type="number" min="0" max="100000" step="0.01" /></div>
+          <div class="field"><label for="psku">SKU / Code</label><input id="psku" name="psku" type="text" pattern="[A-Za-z0-9-]{4,}" /></div>
+        </fieldset>
+        <fieldset>
+          <legend>Inventory</legend>
+          <div class="field"><label for="pstock">Stock Qty</label><input id="pstock" name="pstock" type="number" min="0" /></div>
+            <div class="field"><label for="preorder">Reorder Level</label><input id="preorder" name="preorder" type="number" min="0" /></div>
+            <div class="field"><label for="psupplier">Supplier</label><select id="psupplier" name="psupplier"><option>Internal</option><option>Partner</option></select></div>
+        </fieldset>
+        <fieldset>
+          <legend>Media</legend>
+          <div class="field"><label for="pimage">Product Image</label><input id="pimage" name="pimage" type="file" accept="image/*" /></div>
+          <label class="check"><input type="checkbox" name="featured" /> Featured Product</label>
+          <div class="radio-group" role="radiogroup" aria-label="Active status">
+            <label><input type="radio" name="active" value="active" checked /> Active</label>
+            <label><input type="radio" name="active" value="inactive" /> Inactive</label>
+          </div>
+        </fieldset>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Save</button>
+          <button type="button" class="btn secondary">Save &amp; Continue</button>
+          <button type="reset" class="btn outline">Cancel</button>
+        </div>
+      </form>
+      </section>
+    </section>
+
+    <!-- Profile Settings Panel -->
+    <section id="panel-profile" class="tab-panel" role="tabpanel" tabindex="0" aria-labelledby="label-profile">
+      <div class="quick-actions" aria-labelledby="profile-settings-heading">
+        <h3 id="profile-settings-heading">Profile Settings</h3>
+        <form class="product-form" action="#" method="post" novalidate>
+          <fieldset>
+            <legend>Account</legend>
+            <div class="field"><label for="prof-name">Full Name</label><input id="prof-name" name="prof-name" type="text" value="Admin User" /></div>
+            <div class="field"><label for="prof-email">Email</label><input id="prof-email" name="prof-email" type="email" value="admin@site.test" /></div>
+            <div class="field"><label for="prof-pass">New Password</label><input id="prof-pass" name="prof-pass" type="password" minlength="8" /></div>
+          </fieldset>
+          <fieldset>
+            <legend>Preferences</legend>
+            <div class="field"><label><input type="checkbox" name="pref-notify" checked /> Email Notifications</label></div>
+            <div class="field"><label><input type="checkbox" name="pref-twofactor" /> Two-factor Authentication</label></div>
+            <div class="field"><label><input type="checkbox" name="pref-dark" /> Enable Dark Mode (coming soon)</label></div>
+          </fieldset>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Save Changes</button>
+            <button type="reset" class="btn outline">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  <button class="fab" aria-label="Add new item">＋</button>
+  </main>
+  <footer class="dash-footer" aria-label="Footer">
+    <small>Hyderabad Office: 5th Floor, Phoenix Tech Tower, HITEC City, Hyderabad 500081, India · &copy; <span id="year"></span> InnovateTech Solutions Dashboard</small>
+  </footer>
+<script>
+  // Set current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Enhance tabs accessibility: update aria-selected and page title text when radio changes
+  const radios = document.querySelectorAll('.tab-input');
+  const labels = document.querySelectorAll('.tabs [role=tab]');
+  const pageTitle = document.querySelector('.page-title');
+  function updateTabs(){
+    radios.forEach(r => {
+      const lbl = document.querySelector('label[for="'+r.id+'"]');
+      if(lbl){lbl.setAttribute('aria-selected', r.checked ? 'true' : 'false');}
+    });
+    const active = document.querySelector('.tabs [role=tab][aria-selected="true"]');
+    if(active && pageTitle){pageTitle.textContent = active.textContent.trim();}
+  }
+  radios.forEach(r => r.addEventListener('change', updateTabs));
+  updateTabs();
+  // Panel activation
+  const panels = document.querySelectorAll('.tab-panel');
+  function setActivePanel(){
+    const activeRadio = document.querySelector('.tab-input:checked');
+    panels.forEach(p=>p.classList.remove('active'));
+    if(activeRadio){
+      const panelId = activeRadio.id.replace('tab','panel');
+      const panel = document.getElementById(panelId);
+      if(panel){panel.classList.add('active');}
+    }
+  }
+  radios.forEach(r=>r.addEventListener('change', setActivePanel));
+  setActivePanel();
+  // Sidebar + hash sync
+  const sideLinks = document.querySelectorAll('#side-nav a[data-tab-target]');
+  function activateTabByName(name){
+    const radio = document.getElementById('tab-' + name);
+    if(radio){
+      radio.checked = true;
+      radio.dispatchEvent(new Event('change'));
+      updateTabs();
+      setActivePanel();
+      updateSidebar(name);
+      try{localStorage.setItem('dashboard:lastTab', name);}catch(e){}
+    }
+  }
+  function updateSidebar(name){
+    sideLinks.forEach(l=>{
+      const li = l.closest('li');
+      if(li){li.classList.toggle('active', l.dataset.tabTarget===name);} 
+    });
+  }
+  sideLinks.forEach(link=>{
+    link.addEventListener('click', e=>{
+      const name = link.dataset.tabTarget;
+      if(name){
+        e.preventDefault();
+        history.replaceState(null, '', '#' + name);
+        activateTabByName(name);
+      }
+    });
+  });
+  function applyHash(){
+    const h = location.hash.replace('#','');
+    const valid = ['overview','orders','users','products','quick','profile'];
+    if(valid.includes(h)) activateTabByName(h);
+    else {
+      let stored=null; try{stored = localStorage.getItem('dashboard:lastTab');}catch(e){}
+      if(stored && valid.includes(stored)) activateTabByName(stored); else activateTabByName('overview');
+    }
+  }
+  window.addEventListener('hashchange',applyHash);
+  applyHash();
+  // Allow left/right arrow key nav for radios (manual since hidden)
+  labels.forEach((lbl,i) => {
+    lbl.addEventListener('keydown', e => {
+      if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){
+        e.preventDefault();
+        let idx = i;
+        if(e.key==='ArrowRight') idx = (i+1)%radios.length;
+        else if(e.key==='ArrowLeft') idx = (i-1+radios.length)%radios.length;
+        else if(e.key==='Home') idx = 0; else if(e.key==='End') idx = radios.length-1;
+        radios[idx].checked = true; radios[idx].dispatchEvent(new Event('change'));
+        labels[idx].focus();
+      }
+    });
+  });
+  // Sidebar toggle (mobile) with accessibility
+  const menuToggle = document.querySelector('.menu-toggle');
+  if(menuToggle){
+    menuToggle.addEventListener('click',()=>{
+      const open = document.body.classList.toggle('nav-open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true':'false');
+      if(open){
+        const firstLink = document.querySelector('#side-nav a');
+        if(firstLink) firstLink.focus();
+      }
+    });
+    window.addEventListener('keyup',e=>{
+      if(e.key==='Escape' && document.body.classList.contains('nav-open')){
+        document.body.classList.remove('nav-open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.focus();
+      }
+    });
+    window.addEventListener('resize',()=>{
+      if(window.innerWidth>900 && document.body.classList.contains('nav-open')){
+        document.body.classList.remove('nav-open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+  // Reduce motion preference: disable animations
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('.tab-panel').forEach(p=>p.style.animation='none');
+  }
+  // Overlay + focus trap for sidebar
+  const overlay = document.querySelector('.sidebar-overlay');
+  let lastFocusedBeforeMenu = null;
+  function openSidebar(){
+    lastFocusedBeforeMenu = document.activeElement;
+    document.body.classList.add('nav-open');
+    menuToggle.setAttribute('aria-expanded','true');
+    if(overlay) overlay.hidden = false;
+    const firstLink = document.querySelector('#side-nav a');
+    if(firstLink) firstLink.focus();
+    trapFocus();
+  }
+  function closeSidebar(){
+    document.body.classList.remove('nav-open');
+    menuToggle.setAttribute('aria-expanded','false');
+    if(overlay){overlay.hidden = true;}
+    releaseFocus();
+    if(lastFocusedBeforeMenu) lastFocusedBeforeMenu.focus();
+  }
+  if(menuToggle){
+    menuToggle.addEventListener('click', ()=>{
+      const open = !document.body.classList.contains('nav-open');
+      open ? openSidebar() : closeSidebar();
+    });
+  }
+  if(overlay){
+    overlay.addEventListener('click', closeSidebar);
+  }
+  function trapFocus(){
+    const focusable = Array.from(document.querySelectorAll('.sidebar a, .sidebar button'));
+    function handle(e){
+      if(!document.body.classList.contains('nav-open')) return;
+      if(e.key==='Tab'){
+        if(focusable.length===0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length-1];
+        if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus();}
+        else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus();}
+      }
+      if(e.key==='Escape'){closeSidebar();}
+    }
+    document.addEventListener('keydown', handle);
+    trapFocus._handler = handle;
+  }
+  function releaseFocus(){
+    if(trapFocus._handler){document.removeEventListener('keydown', trapFocus._handler);}
+  }
+  window.addEventListener('resize',()=>{
+    if(window.innerWidth>900 && document.body.classList.contains('nav-open')) closeSidebar();
+  });
+</script>
+</body>
+</html>
